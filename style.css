@@ -1,0 +1,21 @@
+body {
+    background-color: lightsteelblue;
+}
+
+table {
+    width: 60%;
+}
+
+table, tr, th, td {
+    border: solid 2px black;
+    border-collapse: collapse;
+    padding: 15px;
+}
+
+th {
+    background-color: lightblue;
+}
+
+td {
+    background-color: lightgoldenrodyellow;
+}
