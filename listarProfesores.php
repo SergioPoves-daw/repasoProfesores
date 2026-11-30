@@ -13,7 +13,9 @@
                 <th>Nombre</th>
                 <th>Siglas</th>
                 <th>Correo</th>
+                <th>Etapa principal</th>
                 <th>Tutor</th>
+                <th>Gestión</th>
             </tr>
             <?php
                 if (isset($datos)) {
@@ -22,7 +24,12 @@
                             echo '<td>' . $profesor["nombreApellidos"] . '</td>';
                             echo '<td>' . $profesor["siglas"] . '</td>';
                             echo '<td>' . $profesor["correo"] . '</td>';
+                            echo '<td>' . $profesor["etapa_principal"] . '</td>';
                             echo '<td>' . $profesor["tutor"] . '</td>';
+                            echo '<td>
+                                <a href="index.php?controlador=Cprofesor&metodo=obtenerProfModificar&id=' . $profesor["idProfesor"] . '">M</a>
+                                <a href="index.php?controlador=Cprofesor&metodo=obtenerProfEliminar&id=' . $profesor["idProfesor"] . '">E</a>
+                            </td>';
                         echo '<tr>';
                     }
                 }
@@ -34,5 +41,6 @@
                 }
             ?>
         </table>
+        <a href="altaProfesor.html">Añadir</a>
     </body>
 </html>

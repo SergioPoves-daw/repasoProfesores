@@ -2,8 +2,8 @@
     DEFINE('CONTROLADOR', 'Cprofesor');
     DEFINE('METODO', 'listarProfesores');
 
-    $controlador = CONTROLADOR ?? $_GET["controlador"];
-    $metodo = METODO ?? $_GET["metodo"];
+    $controlador = $_GET["controlador"] ?? CONTROLADOR;
+    $metodo = $_GET["metodo"] ?? METODO;
 
     require_once $controlador . '.php';
 

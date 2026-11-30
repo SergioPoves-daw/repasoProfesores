@@ -18,5 +18,20 @@
 
             return $profesores;
         }
+
+        function obtenerProfesor($id) {
+            $sql = 'SELECT * FROM profesores WHERE idProfesor = ' . $id . ';';
+            $res = $this->conexion->query($sql);
+            return $res->fetch_assoc();
+        }
+
+        function altaProfesor($nombre, $siglas, $correo, $etapa, $tutor) {
+            $sql = 'INSERT INTO profesores (nombreApellidos, siglas, correo, etapa_principal, tutor) VALUES (?, ?, ?, ?, ?)';
+
+            $stmt = $this->conexion->prepare($sql);
+            $stmt->bind_param('sssss', $nombre, $siglas, $correo, $etapa, $tutor);
+
+            $stmt->execute();
+        }
     }
 ?>

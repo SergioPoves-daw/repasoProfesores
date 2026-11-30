@@ -2,8 +2,9 @@ body {
     background-color: lightsteelblue;
 }
 
-table {
+table, form {
     width: 60%;
+    margin: 20px;
 }
 
 table, tr, th, td {
@@ -18,4 +19,29 @@ th {
 
 td {
     background-color: lightgoldenrodyellow;
+}
+
+form {
+    background-color: rgba(255, 255, 255, 0.281);
+    padding: 10px;
+    border-radius: 20px;
+    border: solid 1px black;
+}
+
+input {
+    background-color: skyblue;
+    border: solid 2px lightblue;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+a {
+    background-color: paleturquoise;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+td a {
+    padding: 6px;
 }
