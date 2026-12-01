@@ -4,14 +4,14 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="style.css">
-        <title>Modificar</title>
+        <title>Alta</title>
     </head>
     <body>
-        <h1>Modificar profesor <?php echo $datos["nombreApellidos"] ?></h1>
-        <form action="index.php?controlador=Cprofesor&metodo=altaProfesor" method="POST">
+        <h1>ALTA PROFESOR</h1>
+        <form action="../../index.php?controlador=Cprofesor&metodo=altaProfesor" method="POST">
             <p>
                 <label for="nombre">Nombre: </label>
-                <input id="nombre" name="nombre" placeholder="Nombre del profesor" value="<?php echo $datos["nombreApellidos"] ?>" size=30/>
+                <input id="nombre" name="nombre" placeholder="Nombre del profesor"/>
             </p>
             
             <p>
@@ -44,12 +44,12 @@
                 <input type="radio" name="tutor" id="si" value="SI" checked>
                 <label for="si">Si</label>
 
-                <input type="radio" name="tutor" id="NO" value="no">
+                <input type="radio" name="tutor" id="no" value="NO">
                 <label for="no">No</label>
             </p>
 
-            <input type="submit" value="Modificar">
+            <input type="submit" value="Enviar">
         </form>
-        <a href="index.php">Volver</a>
+        <a href="../../index.php?controlador=Cprofesor&metodo=listarProfesores">Volver</a>
     </body>
 </html>
